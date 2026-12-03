@@ -1,0 +1,20 @@
+{
+  "name": "draw-notes",
+  "version": "1.0.0",
+  "description": "Handwriting and drawing notebooks for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "perfect-freehand": "^1.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.0.2"
+  }
+}

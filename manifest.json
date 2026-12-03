@@ -1,0 +1,10 @@
+{
+  "id": "draw-notes",
+  "name": "Draw Notes",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Handwriting and drawing notebooks with pens, highlighter, eraser, lasso, shapes, text, images, paper templates and PDF annotation.",
+  "author": "Tanish Vijayvargiya",
+  "authorUrl": "https://github.com/tanishdt",
+  "isDesktopOnly": false
+}
