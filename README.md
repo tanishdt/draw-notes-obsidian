@@ -90,3 +90,7 @@ npm run build
 ## Licence
 
 MIT. Stroke outlines use [perfect-freehand](https://github.com/steveruizok/perfect-freehand) (MIT).
+
+## Author
+
+Tanish Vijayvargiya, [tanish.digital](https://tanish.digital)
