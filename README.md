@@ -94,3 +94,7 @@ MIT. Stroke outlines use [perfect-freehand](https://github.com/steveruizok/perfe
 ## Author
 
 Tanish Vijayvargiya, [tanish.digital](https://tanish.digital)
+
+## Usage guide
+
+[Handwrite notes and annotate PDFs](https://tools.tanish.digital/blog/obsidian/draw-notes-obsidian/handwrite-notes-and-annotate-pdfs/). Covers setting up a drawing notebook and marking up a PDF.
