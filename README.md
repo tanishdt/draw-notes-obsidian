@@ -6,6 +6,8 @@ Handwriting and drawing notebooks inside Obsidian, in the style of OneNote and G
 
 *Preview captured in a test harness, so toolbar icons appear as short text. In Obsidian they are normal icons.*
 
+Use Draw Notes when you need a handwriting notebook, drawing pages, or PDF annotations. To mark up a Markdown note you already have without editing its text, use [Draw on Notes](https://github.com/tanishdt/draw-on-notes-obsidian#readme).
+
 ## Features
 
 | Area | What you get |
